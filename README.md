@@ -110,11 +110,11 @@ red/amber for failed downloads and accounts).
 
 <p><a id="4-screenshots" href="#4-screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/4-screenshots-dark.svg"><img src=".github/assets/sections/4-screenshots.svg" alt="4. Screenshots" width="100%"></picture></a></p>
 
-<p align="center">
-  <img src="docs/screenshots/preview.png" alt="JD Plain Dark: download list, context menu and settings in monochrome Carbon #161616" width="92%">
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-plain-dark/main/.github/assets/screenshots/preview.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-plain-dark/main/.github/assets/screenshots/preview-light.png" alt="JDownloader in JD Plain Dark with five packages in the download list, white progress bars and an open context menu" width="100%"></picture></p>
 
-<p align="center"><sub>The whole UI in monochrome IBM&nbsp;Carbon <code>#161616</code>: download list, context menu and settings.</sub></p>
+### Plain dark, all the way down
+
+The download list, the menus and the settings all share one quiet dark grey. JDownloader keeps its own colourful icons.
 
 <br>
 
